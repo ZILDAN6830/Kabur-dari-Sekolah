@@ -13,4 +13,4 @@ jobs:
       - run: gradle build
         working-directory: GoseMod
       - uses: actions/upload-artifact@v4
-        with: { name: gosegames, path: GoseMod/build/libs/*.jar }
+        with: { name: kabur-dari-Sekolah, path: Kabur-dari-Sekolah/build/libs/*.jar }

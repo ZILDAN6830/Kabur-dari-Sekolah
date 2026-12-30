@@ -11,6 +11,6 @@ jobs:
         with: { gradle-version: '9.9.4' }
       - run: unzip kabur-dari-sekolah-mod (2).zip
       - run: gradle build
-        working-directory: kabur-dari-sekolah
+        working-directory: kabur-dari-sekolah 2
       - uses: actions/upload-artifact@v4
         with: { name: kabur-dari-sekolah, path: kabur-dari-sekolah/build/libs/*.jar }
